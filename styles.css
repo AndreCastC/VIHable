@@ -52,3 +52,15 @@
   .brand-author{font-size:.72rem;white-space:normal}
   .brand-hashtag{font-size:.72rem}
 }
+
+/* Mejora de accesibilidad movil basada en retroalimentacion comunitaria */
+@media(max-width:520px){
+  .comparison-table{border:0;overflow:visible;background:transparent}
+  .comparison-table .table-head{display:none}
+  .comparison-table>div:not(.table-head){display:grid;grid-template-columns:1fr;gap:.55rem;margin:0 0 1rem;padding:.85rem;border:1px solid var(--line);border-radius:1rem;background:#fff}
+  .comparison-table>div:not(.table-head) span{border:0!important;padding:.8rem .9rem;border-radius:.75rem}
+  .comparison-table>div:not(.table-head) span:first-child{background:#fff0f0;color:#7e2929}
+  .comparison-table>div:not(.table-head) span:first-child::before{content:"Puede existir riesgo";display:block;margin-bottom:.25rem;font-family:Manrope,system-ui,sans-serif;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#a23838}
+  .comparison-table>div:not(.table-head) span:last-child{background:#edf9f3;color:#185f40}
+  .comparison-table>div:not(.table-head) span:last-child::before{content:"No existe riesgo";display:block;margin-bottom:.25rem;font-family:Manrope,system-ui,sans-serif;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#1b704b}
+}
