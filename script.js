@@ -220,3 +220,17 @@ restartButton?.addEventListener('click', () => {
 });
 
 if (questionText) renderQuestion();
+
+// v7: cierra submenús del encabezado después de elegir una sección.
+document.querySelectorAll('.nav-dropdown-menu a').forEach((link) => {
+  link.addEventListener('click', () => {
+    document.querySelectorAll('.nav-dropdown[open]').forEach((dropdown) => dropdown.removeAttribute('open'));
+  });
+});
+
+// En escritorio, cerrar el desplegable de artículos al hacer clic fuera del menú.
+document.addEventListener('click', (event) => {
+  document.querySelectorAll('.nav-dropdown[open]').forEach((dropdown) => {
+    if (!dropdown.contains(event.target)) dropdown.removeAttribute('open');
+  });
+});
