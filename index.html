@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -28,6 +28,7 @@
       <nav id="menu" class="nav" aria-label="Navegación principal">
         <a href="#informacion">Información</a>
         <a href="#articulos">Artículos</a>
+        <a href="#multimedia">Multimedia</a>
         <a href="#prevencion">Prevención</a>
         <a href="#pruebas">Pruebas</a>
         <a href="#recursos">Recursos</a>
@@ -79,14 +80,61 @@
     <section id="articulos" class="section alt">
       <div class="container">
         <p class="eyebrow">Centro de aprendizaje</p>
-        <h2>Cinco artículos para conocer mejor el VIH</h2>
+        <h2>Seis artículos para conocer mejor el VIH</h2>
         <p class="section-intro">Cada artículo resume información científica en un lenguaje accesible e incluye sus referencias.</p>
-        <div class="article-index">
-          <a class="article-card" href="#articulo-1"><span>01</span><div><h3>VIH y sida: conceptos básicos</h3><p>Diferencias, etapas, síntomas y tratamiento.</p></div></a>
-          <a class="article-card" href="#articulo-2"><span>02</span><div><h3>Transmisión y convivencia segura</h3><p>Cómo se transmite y cómo no se transmite.</p></div></a>
-          <a class="article-card" href="#articulo-3"><span>03</span><div><h3>Prevención combinada</h3><p>Condón, PrEP, PEP, pruebas e I = I.</p></div></a>
-          <a class="article-card" href="#articulo-4"><span>04</span><div><h3>Pruebas y tratamiento</h3><p>Diagnóstico, seguimiento y carga viral.</p></div></a>
-          <a class="article-card" href="#articulo-5"><span>05</span><div><h3>Mitos, estigma y derechos</h3><p>Información para una convivencia respetuosa.</p></div></a>
+        <div class="article-index visual-article-index">
+          <a class="article-card visual-card" href="#articulo-1"><img src="assets/vih-basicos.svg" alt="Ilustración sobre VIH y sistema inmunitario" loading="lazy"><div class="article-card-copy"><span>01</span><h3>VIH y sida: conceptos básicos</h3><p>Diferencias, etapas, síntomas y tratamiento.</p><strong>Leer artículo →</strong></div></a>
+          <a class="article-card visual-card" href="#articulo-2"><img src="assets/transmision.svg" alt="Ilustración que diferencia situaciones de riesgo y convivencia segura" loading="lazy"><div class="article-card-copy"><span>02</span><h3>Transmisión y convivencia segura</h3><p>Cómo se transmite y cómo no se transmite.</p><strong>Leer artículo →</strong></div></a>
+          <a class="article-card visual-card" href="#articulo-3"><img src="assets/prevencion.svg" alt="Ilustración de estrategias de prevención combinada" loading="lazy"><div class="article-card-copy"><span>03</span><h3>Prevención combinada</h3><p>Condón, PrEP, PEP, pruebas e I = I.</p><strong>Leer artículo →</strong></div></a>
+          <a class="article-card visual-card" href="#articulo-4"><img src="assets/pruebas.svg" alt="Ilustración del proceso de pruebas y tratamiento" loading="lazy"><div class="article-card-copy"><span>04</span><h3>Pruebas y tratamiento</h3><p>Diagnóstico, seguimiento y carga viral.</p><strong>Leer artículo →</strong></div></a>
+          <a class="article-card visual-card" href="#articulo-5"><img src="assets/estigma.svg" alt="Ilustración sobre respeto, estigma y derechos" loading="lazy"><div class="article-card-copy"><span>05</span><h3>Mitos, estigma y derechos</h3><p>Información para una convivencia respetuosa.</p><strong>Leer artículo →</strong></div></a>
+          <a class="article-card visual-card" href="#articulo-6"><img src="assets/embarazo.svg" alt="Ilustración sobre VIH y embarazo" loading="lazy"><div class="article-card-copy"><span>06</span><h3>VIH y embarazo</h3><p>Embarazo, tratamiento y prevención de la transmisión perinatal.</p><strong>Leer artículo →</strong></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="multimedia" class="section multimedia-section">
+      <div class="container">
+        <p class="eyebrow">Aprende de forma visual</p>
+        <h2>Videos, imágenes y datos rápidos</h2>
+        <p class="section-intro">Además de leer, puedes repasar conceptos clave con recursos audiovisuales. Los videos provienen de instituciones públicas de salud.</p>
+
+        <div class="video-grid">
+          <article class="video-card">
+            <div class="video-frame">
+              <iframe src="https://www.youtube-nocookie.com/embed/47-d_KQItNI" title="PrEP: una opción para la prevención del VIH, CDC" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="video-copy">
+              <p class="video-source">CDC</p>
+              <h3>PrEP: una opción para la prevención del VIH</h3>
+              <p>Un recurso breve para conocer qué es la PrEP, cómo funciona y por qué puede formar parte de una estrategia de prevención.</p>
+            </div>
+          </article>
+          <article class="video-card">
+            <div class="video-frame">
+              <iframe src="https://www.youtube-nocookie.com/embed/kGK0SETb6QM" title="Indetectable igual a intransmisible, Ministerio de Salud" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="video-copy">
+              <p class="video-source">Ministerio de Salud</p>
+              <h3>¿Qué significa Indetectable = Intransmisible?</h3>
+              <p>Explica de manera sencilla por qué una persona con carga viral indetectable no transmite el VIH por vía sexual.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="visual-facts" aria-label="Datos visuales interactivos">
+          <details class="visual-fact">
+            <summary><span class="fact-icon">72 h</span><span><strong>PEP: cada hora cuenta</strong><small>Toca para ver el dato</small></span></summary>
+            <p>La PEP debe iniciarse lo antes posible y, como máximo, dentro de las primeras 72 horas después de una posible exposición.</p>
+          </details>
+          <details class="visual-fact">
+            <summary><span class="fact-icon">I = I</span><span><strong>Indetectable = Intransmisible</strong><small>Toca para ver el dato</small></span></summary>
+            <p>Una persona que mantiene una carga viral indetectable con tratamiento no transmite el VIH por vía sexual.</p>
+          </details>
+          <details class="visual-fact">
+            <summary><span class="fact-icon">✓</span><span><strong>Convivir es seguro</strong><small>Toca para ver el dato</small></span></summary>
+            <p>Abrazar, compartir alimentos, usar el mismo baño, estudiar o trabajar con una persona que vive con VIH no transmite el virus.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -98,6 +146,7 @@
           <p class="eyebrow">Artículo 1</p>
           <h2>VIH y sida: conceptos básicos para comprenderlos sin miedo</h2>
           <p class="lead">VIH y sida no significan lo mismo. Entender la diferencia permite hablar del tema con precisión y reduce temores que no tienen fundamento científico.</p>
+          <figure class="article-visual"><img src="assets/vih-basicos.svg" alt="Resumen visual sobre VIH y sida" loading="lazy"><figcaption>Resumen visual sobre VIH y sida.</figcaption></figure>
 
           <h3>¿Qué hace el VIH en el organismo?</h3>
           <p>El VIH afecta principalmente a células CD4, que ayudan al sistema inmunitario a coordinar la defensa frente a infecciones. Si el virus no se trata, la cantidad de estas células puede disminuir y el cuerpo queda más vulnerable. La terapia antirretroviral impide que el virus se multiplique y permite que el sistema inmunitario se recupere.</p>
@@ -131,6 +180,7 @@
           <p class="eyebrow">Artículo 2</p>
           <h2>Cómo se transmite el VIH y por qué la convivencia cotidiana es segura</h2>
           <p class="lead">La transmisión requiere que ciertos fluidos entren en contacto con una vía de entrada al organismo. La convivencia común no produce esta situación.</p>
+          <figure class="article-visual"><img src="assets/transmision.svg" alt="Resumen visual sobre transmisión y convivencia segura" loading="lazy"><figcaption>Resumen visual sobre transmisión y convivencia segura.</figcaption></figure>
 
           <h3>Situaciones en las que puede ocurrir transmisión</h3>
           <ul class="check-list">
@@ -141,12 +191,25 @@
           </ul>
 
           <h3>Situaciones que no transmiten el VIH</h3>
-          <div class="comparison-table" role="table" aria-label="Comparación de situaciones que transmiten y no transmiten VIH">
-            <div class="table-head" role="row"><span role="columnheader">Puede existir riesgo</span><span role="columnheader">No existe riesgo</span></div>
-            <div role="row"><span role="cell">Sexo anal o vaginal sin prevención</span><span role="cell">Abrazar o dar la mano</span></div>
-            <div role="row"><span role="cell">Compartir agujas o jeringas</span><span role="cell">Compartir alimentos, vasos o cubiertos</span></div>
-            <div role="row"><span role="cell">Contacto directo con sangre</span><span role="cell">Usar baños, albercas o transporte público</span></div>
-            <div role="row"><span role="cell">Embarazo, parto o lactancia sin atención</span><span role="cell">Tos, estornudos, sudor, lágrimas o mosquitos</span></div>
+          <div class="risk-comparison" aria-label="Comparación de situaciones de riesgo y situaciones sin riesgo de transmisión del VIH">
+            <section class="risk-group risk-group--possible" aria-labelledby="risk-title">
+              <h4 id="risk-title"><span aria-hidden="true">⚠️</span> Puede existir riesgo</h4>
+              <ul>
+                <li>Sexo anal o vaginal sin prevención.</li>
+                <li>Compartir agujas o jeringas.</li>
+                <li>Contacto directo con sangre.</li>
+                <li>Embarazo, parto o lactancia sin atención y tratamiento.</li>
+              </ul>
+            </section>
+            <section class="risk-group risk-group--none" aria-labelledby="no-risk-title">
+              <h4 id="no-risk-title"><span aria-hidden="true">✓</span> No existe riesgo</h4>
+              <ul>
+                <li>Abrazar o dar la mano.</li>
+                <li>Compartir alimentos, vasos o cubiertos.</li>
+                <li>Usar baños, albercas o transporte público.</li>
+                <li>Tos, estornudos, sudor, lágrimas o mosquitos.</li>
+              </ul>
+            </section>
           </div>
 
           <h3>¿Por qué no se transmite por saliva o contacto casual?</h3>
@@ -172,6 +235,7 @@
           <p class="eyebrow">Artículo 3</p>
           <h2>Prevención combinada: condón, PrEP, PEP, pruebas e I = I</h2>
           <p class="lead">No existe una sola estrategia apropiada para todas las personas. La prevención combinada permite elegir y utilizar varias herramientas según las necesidades de cada situación.</p>
+          <figure class="article-visual"><img src="assets/prevencion.svg" alt="Resumen visual de prevención combinada" loading="lazy"><figcaption>Resumen visual de prevención combinada.</figcaption></figure>
 
           <div id="prevencion" class="strategy-grid">
             <section><span>01</span><h3>Condón</h3><p>Utilizado de forma correcta y constante, reduce el riesgo de VIH y de otras infecciones de transmisión sexual. Debe usarse desde el inicio hasta el final de la relación sexual y con lubricante compatible para disminuir la posibilidad de ruptura.</p></section>
@@ -205,6 +269,7 @@
           <p class="eyebrow">Artículo 4</p>
           <h2>Pruebas, diagnóstico y tratamiento: qué sucede paso a paso</h2>
           <p class="lead">Hacerse una prueba es un acto de autocuidado. Un resultado oportuno permite tomar decisiones informadas y acceder a servicios de salud.</p>
+          <figure class="article-visual"><img src="assets/pruebas.svg" alt="Resumen visual del proceso de pruebas, diagnóstico y tratamiento" loading="lazy"><figcaption>Resumen visual del proceso de pruebas, diagnóstico y tratamiento.</figcaption></figure>
 
           <h3>¿Qué tipos de pruebas existen?</h3>
           <p>Las pruebas pueden detectar anticuerpos, antígenos o material genético del virus. Las pruebas rápidas suelen utilizar una pequeña muestra de sangre o fluido oral y ofrecen resultados en poco tiempo. Un resultado reactivo es preliminar y debe confirmarse siguiendo el protocolo del servicio de salud.</p>
@@ -245,6 +310,7 @@
           <p class="eyebrow">Artículo 5</p>
           <h2>Mitos, estigma y derechos: informar también es prevenir</h2>
           <p class="lead">El estigma puede alejar a las personas de las pruebas, la prevención y el tratamiento. Corregir mitos ayuda a crear comunidades más seguras y respetuosas.</p>
+          <figure class="article-visual"><img src="assets/estigma.svg" alt="Resumen visual sobre mitos, estigma y derechos" loading="lazy"><figcaption>Resumen visual sobre mitos, estigma y derechos.</figcaption></figure>
 
           <div id="mitos" class="myth-grid">
             <section><h3><span aria-hidden="true">✕</span> “El VIH se transmite por un beso o un abrazo”</h3><p><strong>Realidad:</strong> el contacto cotidiano, la saliva y los abrazos no transmiten el VIH.</p></section>
@@ -270,6 +336,53 @@
             <ol>
               <li>ONUSIDA. (2024). <a href="https://www.unaids.org/sites/default/files/media_asset/undetectable-untransmittable_es.pdf" target="_blank" rel="noopener">Indetectable = Intransmisible</a>.</li>
               <li>Organización Mundial de la Salud. (2025). <a href="https://www.who.int/es/news-room/fact-sheets/detail/hiv-aids" target="_blank" rel="noopener">VIH y sida</a>.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article id="articulo-6" class="section long-article alt">
+      <div class="container article-layout">
+        <aside class="article-number" aria-hidden="true">06</aside>
+        <div class="article-body">
+          <p class="eyebrow">Artículo 6</p>
+          <h2>VIH y embarazo: información para un embarazo cuidado y acompañado</h2>
+          <p class="lead">Una persona que vive con VIH puede tener un embarazo saludable. El diagnóstico oportuno, el tratamiento antirretroviral y el seguimiento médico reducen de manera muy importante la posibilidad de transmisión del VIH al bebé.</p>
+          <figure class="article-visual"><img src="assets/embarazo.svg" alt="Resumen visual sobre VIH y embarazo" loading="lazy"><figcaption>VIH y embarazo: tratamiento, seguimiento y prevención de la transmisión perinatal.</figcaption></figure>
+
+          <h3>¿Puede una persona con VIH tener hijos?</h3>
+          <p>Sí. Vivir con VIH no impide formar una familia. Con atención prenatal y tratamiento antirretroviral, es posible proteger la salud de la persona embarazada y disminuir la probabilidad de transmisión perinatal del VIH durante el embarazo, el parto y la alimentación del bebé.</p>
+
+          <div class="callout"><strong>Dato importante:</strong> cuando el tratamiento antirretroviral se toma según lo indicado durante el embarazo, el parto y la lactancia, la probabilidad de transmisión perinatal puede reducirse a menos del 1%.</div>
+
+          <h3>La importancia del tratamiento durante el embarazo</h3>
+          <p>Los medicamentos antirretrovirales deben iniciarse lo antes posible cuando se diagnostica VIH durante el embarazo o continuarse si la persona ya recibía tratamiento. El objetivo es mantener la carga viral lo más baja posible, idealmente indetectable. El equipo de salud determina qué medicamentos y dosis son apropiados en cada caso.</p>
+
+          <h3>Prueba de VIH durante el embarazo</h3>
+          <p>Realizar la prueba antes del embarazo o lo más temprano posible durante cada embarazo permite detectar el VIH y comenzar tratamiento oportunamente. Si existe una posible exposición durante el embarazo, el personal de salud puede recomendar repetir la prueba de acuerdo con el momento de la exposición y el tipo de prueba utilizada.</p>
+
+          <div class="pregnancy-steps" aria-label="Medidas de cuidado durante el embarazo y después del nacimiento">
+            <section><span>1</span><div><h3>Atención prenatal</h3><p>Acudir a consultas y realizar las pruebas indicadas ayuda a vigilar la salud y la carga viral.</p></div></section>
+            <section><span>2</span><div><h3>Tratamiento continuo</h3><p>Tomar los antirretrovirales como fueron prescritos reduce la carga viral y protege a la persona embarazada y al bebé.</p></div></section>
+            <section><span>3</span><div><h3>Plan para el parto</h3><p>La vía del parto se decide según la situación clínica y la carga viral. Cuando la carga viral está controlada, el parto vaginal suele ser una opción segura.</p></div></section>
+            <section><span>4</span><div><h3>Atención del recién nacido</h3><p>Los bebés expuestos al VIH reciben medicamentos después del nacimiento y seguimiento con pruebas específicas.</p></div></section>
+          </div>
+
+          <h3>¿El bebé necesita medicamentos?</h3>
+          <p>Sí. Los bebés que estuvieron expuestos al VIH durante el embarazo o el parto reciben medicamentos antirretrovirales después de nacer para disminuir aún más la posibilidad de transmisión. El esquema y la duración dependen del nivel de riesgo y deben ser indicados por el equipo de salud.</p>
+
+          <h3>¿Qué ocurre con la lactancia?</h3>
+          <p>El VIH puede transmitirse a través de la leche materna. Las recomendaciones sobre alimentación del bebé dependen del país, el acceso a alternativas seguras, la carga viral y las condiciones de salud. Esta decisión debe tomarse con acompañamiento del equipo médico; no conviene suspender o iniciar la lactancia sin orientación profesional.</p>
+
+          <div class="callout emergency"><strong>Si estás embarazada y acabas de recibir un diagnóstico de VIH:</strong> busca atención médica especializada lo antes posible. Empezar o continuar el tratamiento de manera temprana mejora la salud y reduce de forma considerable el riesgo de transmisión al bebé.</div>
+
+          <div class="references-inline">
+            <h3>Referencias del artículo</h3>
+            <ol>
+              <li>HIVinfo, National Institutes of Health. (2025). <a href="https://hivinfo.nih.gov/es/understanding-hiv/fact-sheets/prevencion-de-la-transmision-perinatal-del-vih-durante-el-embarazo-y" target="_blank" rel="noopener">Prevención de la transmisión perinatal del VIH durante el embarazo y parto</a>.</li>
+              <li>HIVinfo, National Institutes of Health. (2025). <a href="https://hivinfo.nih.gov/es/understanding-hiv/fact-sheets/medicamentos-contra-el-vih-durante-el-embarazo-y-parto" target="_blank" rel="noopener">Medicamentos contra el VIH durante el embarazo y parto</a>.</li>
+              <li>HIVinfo, National Institutes of Health. (2025). <a href="https://hivinfo.nih.gov/es/understanding-hiv/fact-sheets/prevencion-de-la-transmision-perinatal-del-vih-despues-del-parto" target="_blank" rel="noopener">Prevención de la transmisión perinatal del VIH después del parto</a>.</li>
             </ol>
           </div>
         </div>
@@ -381,11 +494,11 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div><strong>VIHable</strong><p>Proyecto comunitario de servicio social.</p></div>
-      <p>Información educativa revisada con fuentes institucionales. Última actualización: julio de 2026.</p>
+      <p>Información educativa revisada con fuentes institucionales. Última actualización: agosto de 2026.</p>
     </div>
   </footer>
 
   <button class="back-to-top" aria-label="Volver al inicio" title="Volver al inicio">↑</button>
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>

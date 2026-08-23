@@ -64,3 +64,75 @@
   .comparison-table>div:not(.table-head) span:last-child{background:#edf9f3;color:#185f40}
   .comparison-table>div:not(.table-head) span:last-child::before{content:"No existe riesgo";display:block;margin-bottom:.25rem;font-family:Manrope,system-ui,sans-serif;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#1b704b}
 }
+
+
+/* Feedback v3: comparacion de riesgo claramente separada en movil y escritorio */
+.risk-comparison{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0}
+.risk-group{overflow:hidden;border:1px solid var(--line);border-radius:1.15rem;background:#fff}
+.risk-group h4{margin:0;padding:1rem 1.1rem;font:800 1.05rem/1.25 Manrope,system-ui,sans-serif}
+.risk-group ul{list-style:none;margin:0;padding:.4rem 1.1rem 1rem}
+.risk-group li{position:relative;margin:0;padding:.8rem 0 .8rem 1.55rem;border-bottom:1px solid var(--line)}
+.risk-group li:last-child{border-bottom:0}
+.risk-group li::before{position:absolute;left:0;top:.8rem;font-weight:800}
+.risk-group--possible{border-color:#e1b9b9}
+.risk-group--possible h4{background:#8b2e2e;color:#fff}
+.risk-group--possible li::before{content:"!";color:#9a3535}
+.risk-group--none{border-color:#b7d9c8}
+.risk-group--none h4{background:#185f40;color:#fff}
+.risk-group--none li::before{content:"✓";color:#1b704b}
+@media(max-width:620px){
+  .risk-comparison{grid-template-columns:1fr;gap:1.15rem}
+  .risk-group h4{font-size:1.08rem;padding:1rem}
+  .risk-group ul{padding:.3rem 1rem .8rem}
+  .risk-group li{padding:.85rem 0 .85rem 1.5rem;font-size:1rem}
+}
+
+/* Artículo: VIH y embarazo */
+.pregnancy-steps{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0 2rem}
+.pregnancy-steps section{display:flex;gap:1rem;align-items:flex-start;border:1px solid var(--line);border-radius:1.1rem;padding:1.2rem;background:white}
+.pregnancy-steps section>span{display:grid;place-items:center;flex:0 0 auto;width:38px;height:38px;border-radius:50%;background:var(--brand);color:white;font:800 1rem Manrope}
+.pregnancy-steps h3{margin:.1rem 0 .35rem;font-size:1.05rem}
+.pregnancy-steps p{margin:0;color:var(--muted)}
+@media(max-width:700px){.pregnancy-steps{grid-template-columns:1fr}}
+
+/* Feedback v6: más contenido visual e interactivo */
+.visual-article-index{grid-template-columns:repeat(2,minmax(0,1fr))}
+.visual-article-index .article-card:last-child{grid-column:auto}
+.visual-card{display:block;overflow:hidden;padding:0;background:#fff}
+.visual-card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid var(--line)}
+.article-card-copy{padding:1.15rem 1.25rem 1.3rem}
+.article-card-copy>span{display:block;font-family:Manrope;font-weight:800;font-size:1.7rem;line-height:1;color:var(--brand);margin-bottom:.45rem}
+.article-card-copy h3{margin:.1rem 0 .35rem}
+.article-card-copy p{margin:0 0 .8rem;color:var(--muted)}
+.article-card-copy strong{color:var(--brand-dark);font-size:.95rem}
+.article-visual{margin:1.8rem 0 2.2rem;padding:0;border-radius:1.3rem;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 12px 30px rgba(24,33,43,.07)}
+.article-visual img{display:block;width:100%;height:auto}
+.article-visual figcaption{padding:.75rem 1rem;color:var(--muted);font-size:.9rem}
+.multimedia-section{background:linear-gradient(180deg,#fffdfb 0,#f7f0f4 100%);scroll-margin-top:110px}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;margin-top:2rem}
+.video-card{background:#fff;border:1px solid var(--line);border-radius:1.4rem;overflow:hidden;box-shadow:0 16px 40px rgba(24,33,43,.08)}
+.video-frame{position:relative;aspect-ratio:16/9;background:#111820}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-copy{padding:1.2rem 1.25rem 1.35rem}
+.video-copy h3{margin:.15rem 0 .55rem}
+.video-copy p{margin:.4rem 0;color:var(--muted)}
+.video-source{display:inline-block!important;margin:0 0 .35rem!important;padding:.2rem .55rem;border-radius:999px;background:#f9edf2;color:var(--brand-dark)!important;font:800 .76rem Manrope;text-transform:uppercase;letter-spacing:.08em}
+.visual-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.2rem}
+.visual-fact{background:#fff;border:1px solid var(--line);border-radius:1.15rem;overflow:hidden}
+.visual-fact[open]{border-color:#d5a1b7;box-shadow:0 10px 25px rgba(24,33,43,.06)}
+.visual-fact summary{display:flex;align-items:center;gap:.9rem;padding:1rem;cursor:pointer;list-style:none}
+.visual-fact summary::-webkit-details-marker{display:none}
+.visual-fact summary>span:last-child{display:flex;flex-direction:column}
+.visual-fact summary small{font-size:.8rem;color:var(--muted);font-weight:400}
+.visual-fact p{margin:0;padding:0 1rem 1rem;color:var(--muted)}
+.fact-icon{display:grid;place-items:center;flex:0 0 auto;min-width:56px;height:56px;padding:0 .45rem;border-radius:18px;background:var(--brand);color:#fff;font:800 1rem Manrope}
+@media(max-width:850px){
+  .visual-article-index,.video-grid{grid-template-columns:1fr}
+  .visual-facts{grid-template-columns:1fr}
+}
+@media(max-width:520px){
+  .visual-card img{aspect-ratio:16/10}
+  .article-visual{margin:1.35rem 0 1.8rem;border-radius:1rem}
+  .video-copy{padding:1rem}
+  .fact-icon{min-width:50px;height:50px;border-radius:15px}
+}
